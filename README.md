@@ -1,2 +1,32 @@
 # Address-Book-Management-System
-A menu-driven Address Book Management System developed using C programming. It allows users to create, search, edit, delete, and display contact information. The project uses structures, arrays, functions, file handling, and data validation to manage contact details efficiently.
+
+# Overview
+A menu-driven Address Book Management System developed using C programming. This project allows users to manage contact information efficiently.
+
+# Features
+- Add contacts
+- Search contacts
+- Edit contacts
+- Delete contacts
+- Display contacts
+- Validate contact details
+- Store contact information using file handling
+
+# Technologies Used
+- C Programming
+- Structures
+- Arrays
+- Functions
+- Pointers
+- File Handling
+- String Manipulation
+
+# How to Compile
+bash
+gcc *.c -o addressbook
+
+# How to Run
+./addressbook
+
+## Author
+Sanika Chavan
