@@ -22,7 +22,6 @@ A menu-driven Address Book Management System developed using C programming. This
 - String Manipulation
 
 # How to Compile
-bash
 gcc *.c -o addressbook
 
 # How to Run
